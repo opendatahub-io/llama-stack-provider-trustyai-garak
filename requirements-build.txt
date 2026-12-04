@@ -663,9 +663,9 @@ typing-extensions==4.15.0 \
     --hash=sha256:0cea48d173cc12fa28ecabc3b837ea3cf6f38c6d1136f85cbaaf598984861466 \
     --hash=sha256:f0fa19c6845758ab08074a0cfa8b7aecb71c999ca73d62883bc25cc018c4e548
     # via setuptools-scm
-versioneer==0.29 \
-    --hash=sha256:0f1a137bb5d6811e96a79bb0486798aeae9b9c6efc24b389659cebb0ee396cb9 \
-    --hash=sha256:5ab283b9857211d61b53318b7c792cf68e798e765ee17c27ade9f6c924235731
+versioneer==0.30 \
+    --hash=sha256:697506f246140c80859e5ea4b1433fd80eff649a806e7cfc853f64fb3fc056a8 \
+    --hash=sha256:9397182f741c16a96a769a92ff2b814cb08398f9612c3d1ff652df223b7bd9e5
     # via pandas
 wheel==0.46.2 \
     --hash=sha256:33ae60725d69eaa249bc1982e739943c23b34b58d51f1cb6253453773aca6e65 \
