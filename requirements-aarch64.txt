@@ -1454,9 +1454,9 @@ kfp==2.14.6 \
     # via
     #   llama-stack-provider-trustyai-garak (pyproject.toml)
     #   kfp-kubernetes
-kfp-kubernetes==2.14.6 \
-    --hash=sha256:34e69d5c3b4573c929feccd03d3aafa6e9177478774dfa93f74b12ea1d3e1e91 \
-    --hash=sha256:3ab5e67e05ec6ff1962643ef01d9fdad98ec74b4694d2420f16e8d3a7ddb72a2
+kfp-kubernetes==2.18.3 \
+    --hash=sha256:7b1d94eb71c8edfa3e372e6a73a845a227565bb465ca1911ec1ecbb81a1ca6d3 \
+    --hash=sha256:d25082c6880ceea22eabcf21212e4ba5d0dbf1def4823140b5778d365e3fd1d9
     # via llama-stack-provider-trustyai-garak (pyproject.toml)
 kfp-pipeline-spec==2.15.1 \
     --hash=sha256:124508281a20adea7933e2b9db03a02bc10c102bbe2138da91aec06cb9b4db03 \
