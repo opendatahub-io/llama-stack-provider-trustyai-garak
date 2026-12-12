@@ -952,9 +952,9 @@ google-cloud-core==2.5.0 \
     # via
     #   google-cloud-storage
     #   google-cloud-translate
-google-cloud-storage==3.6.0 \
-    --hash=sha256:29cc6b9a6c0fc9cdad071e375d540a5a50fbc9a7fad8300fa02fb904f6fe2ca2 \
-    --hash=sha256:5decbdddd63b7d1fc3e266a393ad6453d2e27d172bd982b1e2f15481668db097
+google-cloud-storage==3.18.0 \
+    --hash=sha256:995c8becf762b7b97e689f88d847f19c2a68dac61d38d93d10837c944add01f5 \
+    --hash=sha256:db1e3978b83976d63a1185a35ec337961cd71f0588c008cc0ae6afab574a4173
     # via kfp
 google-cloud-translate==3.23.0 \
     --hash=sha256:1bc0df04eb60257be17b0dd2a4e24aab93e021d075631007a3975a54431cdb56 \
