@@ -956,9 +956,9 @@ google-cloud-storage==3.6.0 \
     --hash=sha256:29cc6b9a6c0fc9cdad071e375d540a5a50fbc9a7fad8300fa02fb904f6fe2ca2 \
     --hash=sha256:5decbdddd63b7d1fc3e266a393ad6453d2e27d172bd982b1e2f15481668db097
     # via kfp
-google-cloud-translate==3.23.0 \
-    --hash=sha256:1bc0df04eb60257be17b0dd2a4e24aab93e021d075631007a3975a54431cdb56 \
-    --hash=sha256:28a31230de80a0fef87ad4fc63ea37d926ee8659f72d55b9d709e908f01395a8
+google-cloud-translate==3.29.0 \
+    --hash=sha256:2b7f5130d33cc56616f41da60c98868b2759aa1d3409168be886b44667e1258c \
+    --hash=sha256:559182e144fb09f32164844eb0670d721d442c67b4ffdcec9698042f9e964934
     # via garak
 google-crc32c==1.7.1 \
     --hash=sha256:0f99eaa09a9a7e642a61e06742856eec8b19fc0037832e03f941fe7cf0c8e4db \
