@@ -1491,9 +1491,9 @@ langdetect==1.0.9 \
     --hash=sha256:7cbc0746252f19e76f77c0b1690aadf01963be835ef0cd4b56dddf2a8f1dfc2a \
     --hash=sha256:cbc1fef89f8d062739774bd51eda3da3274006b3661d199c2655f6b3f6d605a0
     # via garak
-langsmith==0.8.18 \
-    --hash=sha256:32dde9c0e67e053e0fb738921fc8ced768af7b8fa83d7a0e3fd63597cf8776dd \
-    --hash=sha256:3940183349993faef48e6c7d08e4822ee9cefd906b362d0e3c2d650314d2f282
+langsmith==0.18.2 \
+    --hash=sha256:12085357910e4380220bb053cea2fa67269d11fe37fb2bfe2e3eb7c2740b8237 \
+    --hash=sha256:ecc1bf3518153a445e76380699470c3b8a3c60a7e9908e72d638403b02ed7dfd
     # via
     #   langchain
     #   langchain-core
